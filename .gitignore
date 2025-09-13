@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# VS Code and IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python build
+*.egg-info/
+dist/
+build/
+
+# Docker
+db_data/
+pgadmin_data/
+
+# Environment variables
+.env
